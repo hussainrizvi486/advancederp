@@ -1,0 +1,19 @@
+:root {
+    --primary: #18536D !important;
+    --btn-primary: #18536D !important;
+}
+
+.navbar.navbar-expand-lg {
+    background: #77aeff3b !important;
+}
+
+body {
+    background-color: #f2f9ff !important;
+}
+
+.for-login .app-logo {
+    width: 5rem !important;
+    height: 5rem !important;
+    max-height: 100% !important;
+    max-width: 100% !important;
+}
